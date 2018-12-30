@@ -1,0 +1,53 @@
+To create Array of Int
+```kotlin
+  var myArray = arrayOf( 7, 2, 6 )
+```
+
+The Array get and set functions are mapped to the [ ] operators
+You can write:
+```kotlin
+  val y = myArray(0)
+  myArray[0] = 8
+```
+or
+```kotlin
+  val y = myArray.get(0)
+  myArray.set(0,8)
+```
+
+For primitive types it is more efficient to use:
+
+    byteArrayOf, intArrayOf, shortArrayOf, longArrayOf, booleanArrayOf, charArrayOf, floatArrayOf, doubleArrayOf
+
+The elements in these arrays are raw types not boxed
+
+Arrays of objects can be created, this is a simple example
+```kotlin
+  class simpleClass(val x : Int) {
+    var property = x
+  }
+
+  var myArray = arrayOf(simpleClass(7), simpleClass(2), simpleClass(6))
+```
+
+More ways to initialize arrays, this methods is helpful to create large arrays
+
+Use a factory function to create an Array of nullable types with all values initialized to null
+```kotlin
+  var myArray = arrayOfNulls <Int>(100)
+```
+Use the Array constructor it takes two parameters, the size and a function to initialize the values
+
+example 1:
+```kotlin
+  var myArray = Array(100, { i -> i * 2 })
+```
+example 2:
+```kotlin
+  var myArray = Array(100, { 0 })
+```
+example 3:
+```kotlin
+  var myArray = Array(100, { i -> simpleClass(i) })
+
+
