@@ -1,3 +1,15 @@
+Arrays do have limitations and it might be better to use List and MutableList
+
+Still arrays can perfectly fit and be efficient in some situations
+
+Some of Array's Limitations are:
+
+* It cannot be resized
+
+* It is invariant
+
+***
+
 To create Array of Int
 ```kotlin
   var myArray = arrayOf( 7, 2, 6 )
@@ -30,6 +42,7 @@ Arrays of objects can be created, this is a simple example
   var myArray = arrayOf(simpleClass(7), simpleClass(2), simpleClass(6))
 ```
 
+
 More ways to initialize arrays, this methods is helpful to create large arrays
 
 Use a factory function to create an Array of nullable types with all values initialized to null
@@ -49,5 +62,20 @@ example 2:
 example 3:
 ```kotlin
   var myArray = Array(100, { i -> simpleClass(i) })
+```
+
+The Array class has a lot of methods that can be used for manipulation
+
+The forEach and forEachIndexed functions can also be used to loop through the array
+
+```kotlin
+  myArray.forEach{ i -> println(i) }
+```
+or use a for loop
+```kotlin
+  for( i in myArray.indices ) {
+    println(myArray[i])
+  }
+```
 
 
