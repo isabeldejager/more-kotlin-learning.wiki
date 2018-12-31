@@ -14,19 +14,19 @@ Some of Array's **Limitations** are:
 
 ## To create Array
 ```kotlin
-  var myArray = arrayOf( 7, 2, 6 )
+  var myArray = arrayOf(7, 2, 6)
 ```
 
 The Array get and set functions are mapped to the [ ] operators
 You can write:
 ```kotlin
-  val y = myArray(0)
+  val y = myArray[0]
   myArray[0] = 8
 ```
 or
 ```kotlin
   val y = myArray.get(0)
-  myArray.set(0,8)
+  myArray.set(0, 8)
 ```
 
 For **primitive types** it is more efficient to use:
@@ -37,7 +37,7 @@ The elements in these arrays are **_raw types not boxed_**
 
 Arrays of objects can be created, this is a simple example
 ```kotlin
-  class simpleClass(val x : Int) {
+  class SimpleClass(val x : Int) {
     var property = x
   }
 
@@ -49,17 +49,17 @@ More ways to initialize arrays, this methods is helpful to create **large arrays
 
 Use a **factory function** to create an Array of nullable types with all values initialized to null
 ```kotlin
-  var myArray = arrayOfNulls <Int>(100)
+  var myArray = arrayOfNulls<Int>(100)
 ```
 Use the **Array constructor** it takes two parameters, the size and a function to initialize the values
 
 example 1:
 ```kotlin
-  var myArray = Array(100, { i -> i * 2 })
+  var myArray = Array(100) { i -> i * 2 }
 ```
 example 2:
 ```kotlin
-  var myArray = Array(100, { 0 })
+  var myArray = Array(100) { 0 }
 ```
 example 3:
 ```kotlin
@@ -73,11 +73,11 @@ The Array class has a lot of methods that can be used for **manipulation**
 The forEach and forEachIndexed functions can also be used to loop through the array
 
 ```kotlin
-  myArray.forEach{ i -> println(i) }
+  myArray.forEach { i -> println(i) }
 ```
 or use a for loop
 ```kotlin
-  for( i in myArray.indices ) {
+  for (i in myArray.indices) {
     println(myArray[i])
   }
 ```
