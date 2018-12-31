@@ -1,3 +1,5 @@
+# Arrays
+<br/>
 Arrays do have limitations and it might be better to use List and MutableList
 
 Still arrays can perfectly fit and be efficient in some situations
@@ -6,7 +8,7 @@ Some of Array's **Limitations** are:
 
 * It cannot be resized
 
-* It is invariant
+* It is **_invariant_**
 
 <br/>
 
@@ -31,7 +33,7 @@ For **primitive types** it is more efficient to use:
 
     byteArrayOf, intArrayOf, shortArrayOf, longArrayOf, booleanArrayOf, charArrayOf, floatArrayOf, doubleArrayOf
 
-The elements in these arrays are raw types not boxed
+The elements in these arrays are **_raw types not boxed_**
 
 Arrays of objects can be created, this is a simple example
 ```kotlin
@@ -80,4 +82,7 @@ or use a for loop
   }
 ```
 
+``lastIndex`` is a property that will return the array's last index
+
+``asList()`` is an extension function that returns a list that wraps the original array
 
