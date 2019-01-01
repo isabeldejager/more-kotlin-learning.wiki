@@ -1,4 +1,4 @@
-# Arrays
+# Kotlin Arrays
 <br/>
 Arrays do have limitations and it might be better to use List and MutableList
 
