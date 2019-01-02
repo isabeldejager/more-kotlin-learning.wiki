@@ -50,6 +50,8 @@ To be able to format the String the Java method should be used
   val decimalValue = 5.89932
   println("The decimal value rounded to two places are: %.2f".format(decimalValue))
 ```
+
+**String Interpolation** – Strings are constructed using a combination of String, variables, constants, expressions and functions the $ character are used to accomplish this
 <br/>
 
 ## String Literals
